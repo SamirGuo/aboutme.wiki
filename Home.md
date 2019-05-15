@@ -1,1 +1,1 @@
-Welcome to the - wiki!
+一些日常总结：https://www.yuque.com/samirguo/oboxgd/ktb2vc
